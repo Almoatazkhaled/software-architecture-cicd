@@ -1,0 +1,167 @@
+
+> student-grade-cicd@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: 0 => Fail
+ok 1 - 0 => Fail
+  ---
+  duration_ms: 2.242288
+  type: 'test'
+  ...
+# Subtest: 40 => Fail
+ok 2 - 40 => Fail
+  ---
+  duration_ms: 0.283437
+  type: 'test'
+  ...
+# Subtest: 49.99 => Fail
+ok 3 - 49.99 => Fail
+  ---
+  duration_ms: 0.158538
+  type: 'test'
+  ...
+# Subtest: 50 => Pass
+ok 4 - 50 => Pass
+  ---
+  duration_ms: 0.285907
+  type: 'test'
+  ...
+# Subtest: 64.99 => Pass
+ok 5 - 64.99 => Pass
+  ---
+  duration_ms: 0.240176
+  type: 'test'
+  ...
+# Subtest: 65 => Good
+ok 6 - 65 => Good
+  ---
+  duration_ms: 0.212828
+  type: 'test'
+  ...
+# Subtest: 74.99 => Good
+ok 7 - 74.99 => Good
+  ---
+  duration_ms: 0.132474
+  type: 'test'
+  ...
+# Subtest: 75 => Very Good
+ok 8 - 75 => Very Good
+  ---
+  duration_ms: 0.109023
+  type: 'test'
+  ...
+# Subtest: 84.99 => Very Good
+ok 9 - 84.99 => Very Good
+  ---
+  duration_ms: 0.704687
+  type: 'test'
+  ...
+# Subtest: 85 => Excellent
+ok 10 - 85 => Excellent
+  ---
+  duration_ms: 0.501062
+  type: 'test'
+  ...
+# Subtest: 95 => Fail
+not ok 11 - 95 => Fail
+  ---
+  duration_ms: 1.814093
+  type: 'test'
+  location: '/mnt/data/Software_Architecture_CICD/tests/grades.test.js:5:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      {
+    +   grade: 'Excellent',
+    -   grade: 'Fail',
+        passed: true,
+        score: 95
+      }
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    score: 95
+    grade: 'Fail'
+    passed: true
+  actual:
+    score: 95
+    grade: 'Excellent'
+    passed: true
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/Software_Architecture_CICD/tests/grades.test.js:5:45)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 100 => Excellent
+ok 12 - 100 => Excellent
+  ---
+  duration_ms: 0.210904
+  type: 'test'
+  ...
+# Subtest: reject -1
+ok 13 - reject -1
+  ---
+  duration_ms: 1.140745
+  type: 'test'
+  ...
+# Subtest: reject 101
+ok 14 - reject 101
+  ---
+  duration_ms: 0.132121
+  type: 'test'
+  ...
+# Subtest: reject 120
+ok 15 - reject 120
+  ---
+  duration_ms: 0.08934
+  type: 'test'
+  ...
+# Subtest: reject NaN
+ok 16 - reject NaN
+  ---
+  duration_ms: 0.255805
+  type: 'test'
+  ...
+# Subtest: reject Infinity
+ok 17 - reject Infinity
+  ---
+  duration_ms: 0.338829
+  type: 'test'
+  ...
+# Subtest: reject 85
+ok 18 - reject 85
+  ---
+  duration_ms: 0.222566
+  type: 'test'
+  ...
+# Subtest: reject null
+ok 19 - reject null
+  ---
+  duration_ms: 0.142818
+  type: 'test'
+  ...
+# Subtest: reject undefined
+ok 20 - reject undefined
+  ---
+  duration_ms: 0.110632
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 19
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 132.167342
+Intentional failure exit code: 1

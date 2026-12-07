@@ -1,0 +1,142 @@
+
+> student-grade-cicd@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: 0 => Fail
+ok 1 - 0 => Fail
+  ---
+  duration_ms: 1.528296
+  type: 'test'
+  ...
+# Subtest: 40 => Fail
+ok 2 - 40 => Fail
+  ---
+  duration_ms: 0.196092
+  type: 'test'
+  ...
+# Subtest: 49.99 => Fail
+ok 3 - 49.99 => Fail
+  ---
+  duration_ms: 0.090916
+  type: 'test'
+  ...
+# Subtest: 50 => Pass
+ok 4 - 50 => Pass
+  ---
+  duration_ms: 0.081163
+  type: 'test'
+  ...
+# Subtest: 64.99 => Pass
+ok 5 - 64.99 => Pass
+  ---
+  duration_ms: 0.183773
+  type: 'test'
+  ...
+# Subtest: 65 => Good
+ok 6 - 65 => Good
+  ---
+  duration_ms: 0.108615
+  type: 'test'
+  ...
+# Subtest: 74.99 => Good
+ok 7 - 74.99 => Good
+  ---
+  duration_ms: 0.069661
+  type: 'test'
+  ...
+# Subtest: 75 => Very Good
+ok 8 - 75 => Very Good
+  ---
+  duration_ms: 0.064445
+  type: 'test'
+  ...
+# Subtest: 84.99 => Very Good
+ok 9 - 84.99 => Very Good
+  ---
+  duration_ms: 0.358199
+  type: 'test'
+  ...
+# Subtest: 85 => Excellent
+ok 10 - 85 => Excellent
+  ---
+  duration_ms: 0.544508
+  type: 'test'
+  ...
+# Subtest: 95 => Excellent
+ok 11 - 95 => Excellent
+  ---
+  duration_ms: 0.268383
+  type: 'test'
+  ...
+# Subtest: 100 => Excellent
+ok 12 - 100 => Excellent
+  ---
+  duration_ms: 0.063392
+  type: 'test'
+  ...
+# Subtest: reject -1
+ok 13 - reject -1
+  ---
+  duration_ms: 0.420479
+  type: 'test'
+  ...
+# Subtest: reject 101
+ok 14 - reject 101
+  ---
+  duration_ms: 0.060725
+  type: 'test'
+  ...
+# Subtest: reject 120
+ok 15 - reject 120
+  ---
+  duration_ms: 0.046659
+  type: 'test'
+  ...
+# Subtest: reject NaN
+ok 16 - reject NaN
+  ---
+  duration_ms: 0.04323
+  type: 'test'
+  ...
+# Subtest: reject Infinity
+ok 17 - reject Infinity
+  ---
+  duration_ms: 0.044225
+  type: 'test'
+  ...
+# Subtest: reject 85
+ok 18 - reject 85
+  ---
+  duration_ms: 0.041704
+  type: 'test'
+  ...
+# Subtest: reject null
+ok 19 - reject null
+  ---
+  duration_ms: 0.054571
+  type: 'test'
+  ...
+# Subtest: reject undefined
+ok 20 - reject undefined
+  ---
+  duration_ms: 0.064858
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 121.285639
+
+> student-grade-cicd@1.0.0 build
+> node scripts/build.mjs
+
+Build successful: dist/index.html, app.94c8e4df61d1.js, grades.3d1279e79052.js, style.9502832bef9f.css
+Build verification passed: HTML, stylesheet, JS and module imports.
+Local HTTP smoke check: PASS
+YAML parse and job dependency checks: PASS
